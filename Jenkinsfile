@@ -21,7 +21,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 echo 'Deploying application'
-                sh 'docker run -d -p 5000:5000 --name flask-container flask-demo-app'
+                sh 'docker run -d -p 5000:5000 --name flask-container flask-app'
             }
         }
     }
